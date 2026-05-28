@@ -1,0 +1,16 @@
+version: "3"
+
+services:
+  app:
+    build: .
+    stdin_open: true
+    tty: true
+  
+  dev:
+    image: mcr.microsoft.com/dotnet/sdk:8.0
+    working_dir: /app
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
+    command: /bin/bash

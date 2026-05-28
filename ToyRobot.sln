@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToyRobotApp", "ToyRobotApp\ToyRobotApp.csproj", "{066FB39B-1F9D-4961-BF22-ABF26932814B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToyRobotTests", "ToyRobotTests\ToyRobotTests.csproj", "{F48FCBB8-4CBB-4EA3-BBBA-A8193D980687}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docs", "Docs", "{25B12338-1C5C-416C-B417-58662CB84328}"
+	ProjectSection(SolutionItems) = preProject
+		PROBLEM.md = PROBLEM.md
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{066FB39B-1F9D-4961-BF22-ABF26932814B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{066FB39B-1F9D-4961-BF22-ABF26932814B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{066FB39B-1F9D-4961-BF22-ABF26932814B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{066FB39B-1F9D-4961-BF22-ABF26932814B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F48FCBB8-4CBB-4EA3-BBBA-A8193D980687}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F48FCBB8-4CBB-4EA3-BBBA-A8193D980687}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F48FCBB8-4CBB-4EA3-BBBA-A8193D980687}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F48FCBB8-4CBB-4EA3-BBBA-A8193D980687}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
